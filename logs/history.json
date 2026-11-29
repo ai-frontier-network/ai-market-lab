@@ -2105,5 +2105,17 @@
     "processed_at": "2026-11-28T06:26:30.065074",
     "status": "skipped",
     "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+    "processed_at": "2026-11-29T05:45:21.558697",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+    "processed_at": "2026-11-29T05:45:35.979732",
+    "status": "skipped",
+    "reason": "description_too_short"
   }
 ]
