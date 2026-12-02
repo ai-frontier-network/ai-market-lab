@@ -2195,5 +2195,16 @@
     "processed_at": "2026-12-01T14:26:16.038492",
     "status": "skipped",
     "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+    "processed_at": "2026-12-02T20:10:01.481114",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+    "processed_at": "2026-12-02T20:10:06.413435",
+    "status": "published"
   }
 ]
