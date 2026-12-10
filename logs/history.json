@@ -2241,5 +2241,16 @@
     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
     "processed_at": "2026-12-09T09:44:53.098794",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "processed_at": "2026-12-10T13:03:59.347763",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+    "processed_at": "2026-12-10T13:04:04.696418",
+    "status": "published"
   }
 ]
