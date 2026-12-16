@@ -2277,5 +2277,22 @@
     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
     "processed_at": "2026-12-15T18:23:48.352831",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+    "processed_at": "2026-12-16T11:02:10.322113",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "processed_at": "2026-12-16T11:02:30.725675",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+    "processed_at": "2026-12-16T11:03:18.222508",
+    "status": "published"
   }
 ]
